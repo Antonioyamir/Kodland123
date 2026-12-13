@@ -2,5 +2,5 @@ random.randint(1, 3);
 print(random);
 
 y = 1;
-f = 4;
-print(f + y);
+x = 4;
+print(x + y);
